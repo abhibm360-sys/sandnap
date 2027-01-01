@@ -3,7 +3,7 @@
 Prepared 27 Dec 2026 for non-exclusive licence pitches. Everything a portal's content review usually asks for.
 
 ## Ownership
-- Title: **Sandnap — Wake the Giants**, version 1.0.0. Rights holder: Abhishek B M (sole author and publisher, India).
+- Title: **Sandnap — Wake the Giants**, version 1.0.0. Rights holder: Lanternquake (one person, sole author and publisher, India).
 - No publisher, no co-author, no third-party rights holder. No existing exclusive agreement; the CrazyGames and Playgama
   packages are non-exclusive listings.
 - The licence on offer is non-exclusive: a copy for the buyer's portal; all other rights stay with the author.
